@@ -1,0 +1,42 @@
+{
+  "features": [
+    "snap_max",
+    "rot_std",
+    "still_share",
+    "hit_err_mean",
+    "off_angle_ratio",
+    "yaw_pitch_corr",
+    "rot_mean"
+  ],
+  "weights": [
+    -0.1485747235018763,
+    -0.9257239050366903,
+    -1.8492572833872507,
+    1.0223141789861483,
+    0.16969790186295472,
+    -0.22351627254269027,
+    -0.7871284910627204
+  ],
+  "bias": -3.96474481234052,
+  "means": [
+    44.835814490650804,
+    6.700297919095908,
+    0.0948369435871438,
+    29.68155025747091,
+    0.4249372667057923,
+    -0.03125499589641209,
+    5.901032121689319
+  ],
+  "scales": [
+    24.983221522868636,
+    3.3294315688284954,
+    0.0664087040867461,
+    8.98230575049519,
+    0.19211822627926015,
+    0.23720162236900605,
+    2.0175841744500875
+  ],
+  "threshold": 0.75,
+  "about": "8 parameters (7 weights + bias), aim-assist only. Trained on a small slice of real collected windows: 69 legit (3 sessions, capped) + 8 aim-assist. Not a ban tool.",
+  "held_out": "leave-one-legit-session-out: 0/69 legit flagged at 0.75; aim-assist time-split holdout 2/4"
+}

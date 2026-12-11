@@ -1,0 +1,12 @@
+name: NGCCAC-Open
+version: 0.1.0
+main: ngccac.open.OpenPlugin
+api-version: '1.21'
+description: Open-source aim-window collector. Detection lives in the handler.
+commands:
+  ngccacopen:
+    description: status, reload, record
+    usage: /ngccacopen <status|reload|record legit|record cheat>
+permissions:
+  ngccacopen.alerts: {default: op}
+  ngccacopen.record: {default: op}

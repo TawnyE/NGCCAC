@@ -1,0 +1,8 @@
+# Where your handler runs. Keep it on localhost unless you know
+# exactly what you are doing with a proxy in front of it.
+handler-url: "http://127.0.0.1:8765"
+# Seconds of combat per window sent for scoring.
+window-seconds: 10
+# Alert staff when the handler flags a window. Never auto-ban off
+# this. Seriously. A starter model is not a judge.
+alerts: true

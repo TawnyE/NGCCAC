@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+plugin/target/
+handler/my_model.json
+handler/data/labelled.jsonl
+handler/data/synthetic.jsonl

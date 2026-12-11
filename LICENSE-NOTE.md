@@ -1,0 +1,1 @@
+Unlicensed, on purpose. Use it, fork it, sell your version, keep your version secret - your call. No warranty, obviously: if your model false-bans your whole server, that is on your data and your threshold, not this repo.
